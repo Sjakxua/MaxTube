@@ -129,7 +129,9 @@ jobs:
       - name: Install Dependencies
         run: |
           brew unlink openssl@1.1 || true
+          rm -f /usr/local/bin/openssl
           brew install make ldid dpkg
+          brew link –overwrite openssl@3
 
       - name: Set PATH environment variable
         run: |
