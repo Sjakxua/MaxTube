@@ -127,9 +127,9 @@ jobs:
           fi
           
       - name: Install Dependencies
-  run: |
-    brew unlink openssl@1.1 || true
-    brew install make ldid dpkg
+        run: |
+          brew unlink openssl@1.1 || true
+          brew install make ldid dpkg
 
       - name: Set PATH environment variable
         run: |
